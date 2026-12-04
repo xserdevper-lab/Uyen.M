@@ -1,6 +1,6 @@
 {
   "source": "https://orapiweb.pttor.com/oilservice/OilPrice.asmx",
-  "updatedAt": "2026-11-30T01:58:23.880618+00:00",
+  "updatedAt": "2026-12-04T19:44:53.912657+00:00",
   "prices": [
     {
       "name": "ดีเซล B20",
@@ -16,15 +16,15 @@
     },
     {
       "name": "เบนซินแก๊สโซฮอล์ 91",
-      "price": 37.07
+      "price": 37.82
     },
     {
       "name": "เบนซินแก๊สโซฮอล์ 95",
-      "price": 37.44
+      "price": 38.19
     },
     {
       "name": "เบนซิน",
-      "price": 46.93
+      "price": 47.68
     },
     {
       "name": "Super Power GSH95",
