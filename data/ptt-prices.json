@@ -1,14 +1,14 @@
 {
   "source": "https://orapiweb.pttor.com/oilservice/OilPrice.asmx",
-  "updatedAt": "2026-12-11T12:04:39.509745+00:00",
+  "updatedAt": "2026-12-12T05:55:53.232380+00:00",
   "prices": [
     {
       "name": "ดีเซล B20",
-      "price": 32.9
+      "price": 32.2
     },
     {
       "name": "ดีเซล",
-      "price": 39.34
+      "price": 38.64
     },
     {
       "name": "เบนซินแก๊สโซฮอล์ E20",
